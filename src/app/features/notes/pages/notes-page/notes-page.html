@@ -1,0 +1,27 @@
+<main class="notes-container">
+
+  <app-notes-sidebar
+  [notes]="filteredNotes()"
+  [folders]="folders()"
+  [selectedNoteId]="selectedNoteId()"
+  [selectedFolderId]="selectedFolderId()"
+  [selectedView]="selectedView()"
+  (newNoteRequested)="createNote()"
+  (folderCreateRequested)="createFolder()"
+  (noteSelected)="selectNote($event)"
+  (viewSelected)="selectView($event)"
+  (folderSelected)="selectFolder($event)"
+  (folderRenameRequested)="renameFolder($event)"
+  (folderDeleteRequested)="deleteFolder($event)"
+  (exportRequested)="exportData()"
+  (importRequested)="importData($event)"/>
+
+  <app-note-editor 
+  [note]="selectedNote()" 
+  [folders]="folders()"
+  (noteChange)="updateNote($event)" 
+  (saveRequested)="saveCurrentNote()"
+  (deleteRequested)="deleteNote()" 
+  (closeRequested)="closeNote()" />
+
+</main>

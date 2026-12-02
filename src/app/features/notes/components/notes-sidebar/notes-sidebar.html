@@ -1,0 +1,152 @@
+<aside class="sidebar">
+  <header class="sidebar-header">
+    <div class="app-brand">
+      <span class="brand-icon">✎</span>
+      <h1>Cahui Notes</h1>
+    </div>
+  </header>
+
+  <section class="sidebar-actions">
+
+    <button class="action-button" (click)="newNoteRequested.emit()">
+      <span>＋</span>
+      Nueva nota
+    </button>
+
+    <button class="action-button secondary" (click)="folderCreateRequested.emit()">
+      <span>＋</span>
+      Nueva carpeta
+    </button>
+
+  </section>
+
+  <section class="navigation-section">
+
+    <button class="navigation-item" [class.active]="selectedView() === 'all'" (click)="viewSelected.emit('all')">
+      <span>▤</span>
+      <span>Todas las notas</span>
+    </button>
+
+    <button class="navigation-item" [class.active]="selectedView() === 'unfiled'"
+      (click)="viewSelected.emit('unfiled')">
+      <span>📄</span>
+      <span>Sin carpeta</span>
+    </button>
+
+  </section>
+
+  <section class="folders-section">
+
+    <div class="section-header">
+      <span>CARPETAS</span>
+    </div>
+
+    @if (sortedFolders().length === 0) {
+
+    <div class="folder-placeholder">
+      <span>📁</span>
+      <span>Tus carpetas aparecerán aquí</span>
+    </div>
+
+    } @else {
+
+    <div class="folders-list">
+
+      @for (folder of sortedFolders(); track folder.id) {
+
+      <div class="folder-item" [class.active]="selectedFolderId() === folder.id">
+
+        <button class="folder-select" (click)="folderSelected.emit(folder.id)">
+          <span>📁</span>
+          <span class="folder-name">{{ folder.name }}</span>
+        </button>
+
+        <button class="folder-menu-button" (click)="toggleFolderMenu(folder.id)">
+          ⋮
+        </button>
+
+        @if (openFolderMenuId() === folder.id) {
+
+        <div class="folder-menu">
+
+          <button class="folder-menu-option" (click)="folderRenameRequested.emit(folder.id); closeFolderMenu()">
+            ✎ Renombrar
+          </button>
+
+          <button class="folder-menu-option delete-option"
+            (click)="folderDeleteRequested.emit(folder.id); closeFolderMenu()">
+            🗑 Eliminar
+          </button>
+
+        </div>
+
+        }
+
+      </div>
+
+      }
+
+    </div>
+
+    }
+
+  </section>
+
+  <section class="notes-section">
+
+    <div class="section-header">
+      <span>NOTAS</span>
+    </div>
+
+    @if (notes().length === 0) {
+
+    <div class="notes-placeholder">
+      <span>No tienes notas todavía</span>
+    </div>
+
+    } @else {
+
+    <div class="notes-list">
+
+      @for (note of notes(); track note.id) {
+
+      <button class="note-item" [class.active]="selectedNoteId() === note.id" (click)="noteSelected.emit(note.id)">
+
+        <span class="note-item-icon">✎</span>
+
+        <span class="note-item-title">
+          {{
+          note.title.length > 27
+          ? note.title.slice(0, 26) + '…'
+          : note.title || 'Nueva nota'
+          }}
+        </span>
+
+      </button>
+
+      }
+
+    </div>
+
+    }
+
+  </section>
+
+
+  <footer class="sidebar-footer">
+
+    <input #fileInput type="file" accept=".json,application/json" hidden (change)="onImportFileSelected($event)" />
+
+    <button class="footer-button" (click)="fileInput.click()">
+      <span>⬇</span>
+      Importar
+    </button>
+
+    <button class="footer-button" (click)="exportRequested.emit()">
+      <span>⬆</span>
+      Exportar
+    </button>
+
+  </footer>
+
+</aside>
