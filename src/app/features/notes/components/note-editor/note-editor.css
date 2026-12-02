@@ -1,200 +1,199 @@
+
 :host {
-    display: block;
-    flex: 1;
-    min-width: 0;
-    height: 100%;
-  }
-  
-  .editor-container {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    background-color: #282630;
-    color: #e6e0ed;
-  }
-  
-  .editor-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    min-height: 60px;
-    padding: 0 24px;
-    border-bottom: 1px solid #393440;
-  }
-  
-  .note-tab {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 14px;
-    border-bottom: 2px solid #a17ad8;
-    color: #e5d5fa;
-    font-size: 13px;
-  }
-  
-  .tab-icon {
-    color: #b89ae4;
-  }
-  
-  .tab-close {
-    margin-left: 8px;
-    color: #958ba2;
-    cursor: pointer;
-  }
-  
-  .editor-actions {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  
-  .editor-button {
-    padding: 8px 14px;
-    border: 1px solid #49414f;
-    border-radius: 7px;
-    background-color: #36313d;
-    color: #d8c8ee;
-    font-size: 12px;
-    cursor: pointer;
-  }
-  
-  .editor-button:hover {
-    background-color: #453b50;
-  }
-  
-  .editor-button.primary {
-    border-color: transparent;
-    background-color: #7652aa;
-    color: white;
-  }
-  
-  .editor-button.primary:hover {
-    background-color: #8964bd;
-  }
-  
-  .editor-content {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    min-height: 0;
-    padding: 40px 60px;
-  }
-  
-  .note-title {
-    width: 100%;
-    margin-bottom: 24px;
-    padding: 0;
-    border: none;
-    outline: none;
-    background-color: transparent;
-    color: #f0eafa;
-    font-size: 32px;
-    font-weight: 600;
-  }
-  
-  .note-title::placeholder {
-    color: #625b6b;
-  }
-  
-  .note-text {
-    flex: 1;
-    width: 100%;
-    resize: none;
-    padding: 0;
-    border: none;
-    outline: none;
-    background-color: transparent;
-    color: #d0c9d8;
-    font-family: inherit;
-    font-size: 15px;
-    line-height: 1.8;
-  }
-  
-  .note-text::placeholder {
-    color: #716a7b;
-  }
-  
-  .editor-footer {
-    display: flex;
-    justify-content: space-between;
-    padding: 12px 24px;
-    border-top: 1px solid #393440;
-    color: #827a8b;
-    font-size: 11px;
-  }
+  display: block;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+}
 
-  .empty-editor {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    flex: 1;
-    padding: 32px;
-    text-align: center;
-  }
-  
-  .empty-editor-icon {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 70px;
-    height: 70px;
-    margin-bottom: 20px;
-    border-radius: 20px;
-    background-color: #393044;
-    color: #b89ae4;
-    font-size: 32px;
-  }
-  
-  .empty-editor h2 {
-    margin: 0 0 10px;
-    color: #e5d5fa;
-    font-size: 24px;
-  }
-  
-  .empty-editor p {
-    max-width: 350px;
-    margin: 0;
-    color: #827a8b;
-    font-size: 14px;
-    line-height: 1.6;
-  }
-  
-  .note-folder-selector {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 24px;
-    color: #958ba2;
-    font-size: 12px;
-  }
-  
-  .note-folder-selector select {
-    padding: 7px 12px;
-    border: 1px solid #49414f;
-    border-radius: 7px;
-    outline: none;
-    background-color: #36313d;
-    color: #d8c8ee;
-    font-size: 12px;
-    cursor: pointer;
-    transition: border-color 0.2s ease, background-color 0.2s ease;
-  }
-  
-  .note-folder-selector select:hover {
-    border-color: #7652aa;
-    background-color: #403849;
-  }
-  
-  .note-folder-selector select:focus {
-    border-color: #a17ad8;
-    box-shadow: 0 0 0 2px rgba(161, 122, 216, 0.15);
-  }
-  
-  .note-folder-selector select option {
-    background-color: #36313d;
-    color: #d8c8ee;
-  }
+.editor-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #17263b;
+  color: #e0eaf8;
+}
 
-  
+.editor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+  padding: 0 24px;
+  border-bottom: 1px solid #263a56;
+}
+
+.note-tab {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 2px solid #68a9f0;
+  color: #c8e0ff;
+  font-size: 13px;
+}
+
+.tab-icon {
+  color: #83baff;
+}
+
+.tab-close {
+  margin-left: 8px;
+  color: #829bb9;
+  cursor: pointer;
+}
+
+.editor-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.editor-button {
+  padding: 8px 14px;
+  border: 1px solid #34506f;
+  border-radius: 7px;
+  background-color: #20334d;
+  color: #c4d9f2;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.editor-button:hover {
+  background-color: #2c4563;
+}
+
+.editor-button.primary {
+  border-color: transparent;
+  background-color: #315f96;
+  color: white;
+}
+
+.editor-button.primary:hover {
+  background-color: #4077b5;
+}
+
+.editor-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding: 40px 60px;
+}
+
+.note-title {
+  width: 100%;
+  margin-bottom: 24px;
+  padding: 0;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #edf5ff;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.note-title::placeholder {
+  color: #71849d;
+}
+
+.note-text {
+  flex: 1;
+  width: 100%;
+  resize: none;
+  padding: 0;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #c4d4e8;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.note-text::placeholder {
+  color: #8294aa;
+}
+
+.editor-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 24px;
+  border-top: 1px solid #263a56;
+  color: #829bb9;
+  font-size: 11px;
+}
+
+.empty-editor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding: 32px;
+  text-align: center;
+}
+
+.empty-editor-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 70px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  background-color: #203957;
+  color: #83baff;
+  font-size: 32px;
+}
+
+.empty-editor h2 {
+  margin: 0 0 10px;
+  color: #c8e0ff;
+  font-size: 24px;
+}
+
+.empty-editor p {
+  max-width: 350px;
+  margin: 0;
+  color: #829bb9;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.note-folder-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  color: #829bb9;
+  font-size: 12px;
+}
+
+.note-folder-selector select {
+  padding: 7px 12px;
+  border: 1px solid #34506f;
+  border-radius: 7px;
+  outline: none;
+  background-color: #20334d;
+  color: #c4d9f2;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.note-folder-selector select:hover {
+  border-color: #4077b5;
+  background-color: #293f5b;
+}
+
+.note-folder-selector select:focus {
+  border-color: #68a9f0;
+  box-shadow: 0 0 0 2px rgba(104, 169, 240, 0.15);
+}
+
+.note-folder-selector select option {
+  background-color: #20334d;
+  color: #c4d9f2;
+}

@@ -14,9 +14,9 @@
   min-height: 0;
   padding: 20px 16px;
   box-sizing: border-box;
-  background-color: #1d1b24;
-  border-right: 1px solid #393440;
-  color: #e6e0ed;
+  background-color: #101b2d;
+  border-right: 1px solid #263a56;
+  color: #e0eaf8;
 }
 
 .sidebar-header {
@@ -37,7 +37,7 @@
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background-color: #69469b;
+  background-color: #2863a5;
   color: white;
   font-size: 22px;
 }
@@ -63,7 +63,7 @@
   padding: 11px 14px;
   border: none;
   border-radius: 8px;
-  background-color: #7652aa;
+  background-color: #315f96;
   color: white;
   font-size: 14px;
   cursor: pointer;
@@ -71,16 +71,16 @@
 }
 
 .action-button:hover {
-  background-color: #8964bd;
+  background-color: #4077b5;
 }
 
 .action-button.secondary {
-  background-color: #302b39;
-  color: #d8c8ee;
+  background-color: #1c2d45;
+  color: #c4d9f2;
 }
 
 .action-button.secondary:hover {
-  background-color: #3d3548;
+  background-color: #293e5b;
 }
 
 .navigation-section {
@@ -100,7 +100,7 @@
   border: none;
   border-radius: 7px;
   background-color: transparent;
-  color: #d8c8ee;
+  color: #c4d9f2;
   font-size: 13px;
   text-align: left;
   cursor: pointer;
@@ -108,12 +108,12 @@
 }
 
 .navigation-item:hover {
-  background-color: #302b39;
+  background-color: #1c2d45;
 }
 
 .navigation-item.active {
-  background-color: #40344f;
-  color: #c9aaff;
+  background-color: #233e60;
+  color: #83baff;
 }
 
 .folders-section,
@@ -125,12 +125,12 @@
   overflow-x: hidden;
   padding-right: 4px;
   scrollbar-width: thin;
-  scrollbar-color: #625473 transparent;
+  scrollbar-color: #456181 transparent;
 }
 
 .section-header {
   margin-bottom: 12px;
-  color: #958ba2;
+  color: #829bb9;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 1px;
@@ -142,7 +142,7 @@
   flex-direction: column;
   gap: 8px;
   padding: 12px 8px;
-  color: #77717f;
+  color: #71849d;
   font-size: 12px;
 }
 
@@ -162,11 +162,11 @@
 }
 
 .folder-item:hover {
-  background-color: #302b39;
+  background-color: #1c2d45;
 }
 
 .folder-item.active {
-  background-color: #40344f;
+  background-color: #233e60;
 }
 
 .folder-select {
@@ -178,7 +178,7 @@
   padding: 9px 8px;
   border: none;
   background-color: transparent;
-  color: #d8c8ee;
+  color: #c4d9f2;
   font-size: 13px;
   text-align: left;
   cursor: pointer;
@@ -200,14 +200,14 @@
   border: none;
   border-radius: 5px;
   background-color: transparent;
-  color: #bcb2c9;
+  color: #9bb1cc;
   font-size: 18px;
   cursor: pointer;
 }
 
 .folder-menu-button:hover {
-  background-color: #494052;
-  color: #e6e0ed;
+  background-color: #34506f;
+  color: #e0eaf8;
 }
 
 .folder-menu {
@@ -217,9 +217,9 @@
   z-index: 10;
   min-width: 130px;
   padding: 5px;
-  border: 1px solid #494052;
+  border: 1px solid #34506f;
   border-radius: 8px;
-  background-color: #292530;
+  background-color: #192a40;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
 }
 
@@ -232,14 +232,14 @@
   border: none;
   border-radius: 5px;
   background-color: transparent;
-  color: #e6e0ed;
+  color: #e0eaf8;
   font-size: 13px;
   text-align: left;
   cursor: pointer;
 }
 
 .folder-menu-option:hover {
-  background-color: #40344f;
+  background-color: #233e60;
 }
 
 .notes-list {
@@ -257,7 +257,7 @@
   border: none;
   border-radius: 7px;
   background-color: transparent;
-  color: #d8c8ee;
+  color: #c4d9f2;
   font-size: 13px;
   text-align: left;
   cursor: pointer;
@@ -265,12 +265,12 @@
 }
 
 .note-item:hover {
-  background-color: #302b39;
+  background-color: #1c2d45;
 }
 
 .note-item.active {
-  background-color: #40344f;
-  color: #c9aaff;
+  background-color: #233e60;
+  color: #83baff;
 }
 
 .note-item-title {
@@ -287,24 +287,24 @@
   display: flex;
   gap: 8px;
   padding-top: 16px;
-  border-top: 1px solid #393440;
+  border-top: 1px solid #263a56;
   flex-shrink: 0;
 }
 
 .footer-button {
   flex: 1;
   padding: 9px;
-  border: 1px solid #393440;
+  border: 1px solid #263a56;
   border-radius: 7px;
   background-color: transparent;
-  color: #bcb2c9;
+  color: #9bb1cc;
   font-size: 12px;
   cursor: pointer;
 }
 
 .footer-button:hover {
-  background-color: #302b39;
-  color: #e6e0ed;
+  background-color: #1c2d45;
+  color: #e0eaf8;
 }
 
 /* Scrollbar para navegadores basados en WebKit */
@@ -317,7 +317,7 @@
 .folders-section::-webkit-scrollbar-thumb,
 .notes-section::-webkit-scrollbar-thumb {
   border-radius: 5px;
-  background-color: #625473;
+  background-color: #456181;
 }
 
 .folders-section::-webkit-scrollbar-track,

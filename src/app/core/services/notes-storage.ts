@@ -5,7 +5,7 @@ import { NotesData } from '../models/notes-data.model';
   providedIn: 'root',
 })
 export class NotesStorage {
-  private readonly STORAGE_KEY = 'cosank-notes-data';
+  private readonly STORAGE_KEY = 'aurora-notes-data';
 
   private readonly INITIAL_DATA: NotesData = {
     version: 1,

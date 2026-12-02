@@ -1,4 +1,3 @@
-
 :host {
   display: block;
   height: 100%;
@@ -10,5 +9,5 @@
   width: 100%;
   height: 100vh;
   overflow: hidden;
-  background-color: #24222b;
+  background-color: #142238;
 }
