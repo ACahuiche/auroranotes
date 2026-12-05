@@ -1,4 +1,3 @@
-
 :host {
   display: block;
   width: 280px;
@@ -14,12 +13,16 @@
   min-height: 0;
   padding: 20px 16px;
   box-sizing: border-box;
-  background-color: #101b2d;
-  border-right: 1px solid #263a56;
-  color: #e0eaf8;
+  background-color: #1d1b24;
+  border-right: 1px solid #393440;
+  color: #e6e0ed;
 }
 
 .sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   margin-bottom: 28px;
   flex-shrink: 0;
 }
@@ -37,7 +40,7 @@
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background-color: #2863a5;
+  background-color: #69469b;
   color: white;
   font-size: 22px;
 }
@@ -46,6 +49,49 @@
   margin: 0;
   font-size: 18px;
   font-weight: 600;
+}
+
+.position-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.position-toggle-track {
+  display: flex;
+  align-items: center;
+  width: 38px;
+  height: 22px;
+  padding: 3px;
+  border-radius: 20px;
+  background-color: #40344f;
+  transition: background-color 0.2s ease;
+}
+
+.position-toggle-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #c9aaff;
+  transition: transform 0.2s ease;
+}
+
+.position-toggle-track.right {
+  background-color: #7652aa;
+}
+
+.position-toggle-track.right .position-toggle-thumb {
+  transform: translateX(16px);
+}
+
+.position-toggle:focus-visible {
+  outline: 2px solid #c9aaff;
+  outline-offset: 3px;
+  border-radius: 6px;
 }
 
 .sidebar-actions {
@@ -63,7 +109,7 @@
   padding: 11px 14px;
   border: none;
   border-radius: 8px;
-  background-color: #315f96;
+  background-color: #7652aa;
   color: white;
   font-size: 14px;
   cursor: pointer;
@@ -71,16 +117,16 @@
 }
 
 .action-button:hover {
-  background-color: #4077b5;
+  background-color: #8964bd;
 }
 
 .action-button.secondary {
-  background-color: #1c2d45;
-  color: #c4d9f2;
+  background-color: #302b39;
+  color: #d8c8ee;
 }
 
 .action-button.secondary:hover {
-  background-color: #293e5b;
+  background-color: #3d3548;
 }
 
 .navigation-section {
@@ -100,7 +146,7 @@
   border: none;
   border-radius: 7px;
   background-color: transparent;
-  color: #c4d9f2;
+  color: #d8c8ee;
   font-size: 13px;
   text-align: left;
   cursor: pointer;
@@ -108,12 +154,12 @@
 }
 
 .navigation-item:hover {
-  background-color: #1c2d45;
+  background-color: #302b39;
 }
 
 .navigation-item.active {
-  background-color: #233e60;
-  color: #83baff;
+  background-color: #40344f;
+  color: #c9aaff;
 }
 
 .folders-section,
@@ -125,12 +171,12 @@
   overflow-x: hidden;
   padding-right: 4px;
   scrollbar-width: thin;
-  scrollbar-color: #456181 transparent;
+  scrollbar-color: #625473 transparent;
 }
 
 .section-header {
   margin-bottom: 12px;
-  color: #829bb9;
+  color: #9b8ba9;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 1px;
@@ -142,7 +188,7 @@
   flex-direction: column;
   gap: 8px;
   padding: 12px 8px;
-  color: #71849d;
+  color: #91879b;
   font-size: 12px;
 }
 
@@ -162,11 +208,11 @@
 }
 
 .folder-item:hover {
-  background-color: #1c2d45;
+  background-color: #302b39;
 }
 
 .folder-item.active {
-  background-color: #233e60;
+  background-color: #40344f;
 }
 
 .folder-select {
@@ -178,7 +224,7 @@
   padding: 9px 8px;
   border: none;
   background-color: transparent;
-  color: #c4d9f2;
+  color: #d8c8ee;
   font-size: 13px;
   text-align: left;
   cursor: pointer;
@@ -200,14 +246,14 @@
   border: none;
   border-radius: 5px;
   background-color: transparent;
-  color: #9bb1cc;
+  color: #b7a9c8;
   font-size: 18px;
   cursor: pointer;
 }
 
 .folder-menu-button:hover {
-  background-color: #34506f;
-  color: #e0eaf8;
+  background-color: #49414f;
+  color: #e6e0ed;
 }
 
 .folder-menu {
@@ -217,9 +263,9 @@
   z-index: 10;
   min-width: 130px;
   padding: 5px;
-  border: 1px solid #34506f;
+  border: 1px solid #49414f;
   border-radius: 8px;
-  background-color: #192a40;
+  background-color: #302b39;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
 }
 
@@ -232,14 +278,14 @@
   border: none;
   border-radius: 5px;
   background-color: transparent;
-  color: #e0eaf8;
+  color: #e6e0ed;
   font-size: 13px;
   text-align: left;
   cursor: pointer;
 }
 
 .folder-menu-option:hover {
-  background-color: #233e60;
+  background-color: #40344f;
 }
 
 .notes-list {
@@ -257,7 +303,7 @@
   border: none;
   border-radius: 7px;
   background-color: transparent;
-  color: #c4d9f2;
+  color: #d8c8ee;
   font-size: 13px;
   text-align: left;
   cursor: pointer;
@@ -265,12 +311,12 @@
 }
 
 .note-item:hover {
-  background-color: #1c2d45;
+  background-color: #302b39;
 }
 
 .note-item.active {
-  background-color: #233e60;
-  color: #83baff;
+  background-color: #40344f;
+  color: #c9aaff;
 }
 
 .note-item-title {
@@ -287,24 +333,31 @@
   display: flex;
   gap: 8px;
   padding-top: 16px;
-  border-top: 1px solid #263a56;
+  border-top: 1px solid #393440;
   flex-shrink: 0;
 }
 
 .footer-button {
   flex: 1;
   padding: 9px;
-  border: 1px solid #263a56;
+  border: 1px solid #393440;
   border-radius: 7px;
   background-color: transparent;
-  color: #9bb1cc;
+  color: #b7a9c8;
   font-size: 12px;
   cursor: pointer;
 }
 
 .footer-button:hover {
-  background-color: #1c2d45;
-  color: #e0eaf8;
+  background-color: #302b39;
+  color: #e6e0ed;
+}
+
+/* Sidebar a la derecha */
+
+.sidebar.sidebar-right {
+  border-right: none;
+  border-left: 1px solid #393440;
 }
 
 /* Scrollbar para navegadores basados en WebKit */
@@ -317,7 +370,7 @@
 .folders-section::-webkit-scrollbar-thumb,
 .notes-section::-webkit-scrollbar-thumb {
   border-radius: 5px;
-  background-color: #456181;
+  background-color: #625473;
 }
 
 .folders-section::-webkit-scrollbar-track,
